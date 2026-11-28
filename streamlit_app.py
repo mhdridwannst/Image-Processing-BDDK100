@@ -24,7 +24,7 @@ ASSETS = ROOT / "assets"
 SAMPLE_DIR = ASSETS / "samples"
 REPO_URL = "https://github.com/mhdridwannst/Image-Processing-BDDK100"
 
-APP_NAME = "Simpang"
+APP_NAME = "OneTraffic"
 TAGLINE = "Road perception for Indonesian traffic"
 
 PRESETS = {
