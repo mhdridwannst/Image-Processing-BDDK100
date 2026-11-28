@@ -50,7 +50,7 @@ st.markdown("Real-time road object detection and bidirectional traffic flow coun
 tab_img, tab_vid, tab_bench = st.tabs(["Image Detection", "Video Traffic Analytics", "Model Benchmarks"])
 
 with tab_img:
-    col_up, col_demo = st.columns()
+    col_up, col_demo = st.columns((3, 1))
     with col_up:
         uploaded_img = st.file_uploader("Upload road imagery (.jpg, .png)", type=["jpg", "jpeg", "png"], label_visibility="collapsed")
     with col_demo:
@@ -87,12 +87,12 @@ with tab_img:
 
         c1, c2 = st.columns(2)
         c1.image(active_pil, caption="Input Frame", use_container_width=True)
-        c2.image(annotated_rgb, caption="YOLOv8s Perception Output", use_container_width=True)
+        c2.image(annotated_rgb, caption="YOLOv8s Perception Output", use_container_width=True
 
         if counts:
             st.subheader("Class Distribution")
             df = pd.DataFrame(list(counts.items()), columns=["Class", "Count"]).sort_values(by="Count", ascending=False)
-            chart_col, table_col = st.columns()
+            chart_col, table_col = st.columns((2, 1))
             chart_col.bar_chart(df.set_index("Class"), color="#00E676")
             table_col.dataframe(df, use_container_width=True, hide_index=True)
     else:
