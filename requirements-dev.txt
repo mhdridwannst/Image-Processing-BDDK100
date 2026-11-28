@@ -1,0 +1,6 @@
+# Light set for CI and local tests. The tests do not need torch or ultralytics.
+numpy
+pandas
+opencv-python-headless
+pytest
+ruff
