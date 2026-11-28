@@ -69,7 +69,7 @@ with tab_img:
         t0 = time.perf_counter()
         results = model.predict(img_array, conf=conf_threshold, classes=class_indices, verbose=False)
         infer_ms = (time.perf_counter() - t0) * 1000
-        res = results
+        res = results[0]
         annotated_rgb = res.plot()
 
         counts, confs = {}, []
@@ -128,7 +128,7 @@ with tab_vid:
                 break
             frame_idx += 1
             results = model.track(frame, persist=True, tracker="bytetrack.yaml", conf=conf_threshold, verbose=False)
-            res = results
+            res = results[0]
             cv2.line(frame, (counting_line_x, 0), (counting_line_x, height), (0, 255, 255), 2)
 
             if res.boxes is not None and res.boxes.id is not None:
