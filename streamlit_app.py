@@ -38,7 +38,7 @@ with st.sidebar:
     st.divider()
     st.header("Video Analytics Settings")
     line_ratio = st.slider("Sensor Line Position (X)", 0.20, 0.80, 0.50, 0.05)
-    max_vid_frames = st.select_slider("Max Frames to Process", options=, value=300)
+    max_vid_frames = st.select_slider("Max Frames to Process", options=(150, 300, 600), value=300)
     st.divider()
     st.caption("Model: YOLOv8s (BDD100K Fine-Tuned)")
     st.caption("Tracker: ByteTrack Multi-Object Tracker")
