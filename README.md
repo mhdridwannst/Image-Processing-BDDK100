@@ -9,7 +9,7 @@ Detect cars, motorbikes, people and signs in a street photo, or count vehicles c
 A YOLOv8s model fine-tuned on [BDD100K](https://bdd100k.com), tracked with ByteTrack, and wrapped in a Streamlit app.
 Indonesian version: [README.id.md](README.id.md).
 
-![Photo detection](assets/screenshots/surabaya.png)
+![Photo detection](assets/surabaya.png)
 
 ## What it does
 
