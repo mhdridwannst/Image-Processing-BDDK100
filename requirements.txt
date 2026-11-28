@@ -1,5 +1,6 @@
 ultralytics
 opencv-python-headless
-gradio
+streamlit
 pandas
+pillow
 lap
