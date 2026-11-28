@@ -1,4 +1,4 @@
-# Simpang: persepsi jalan untuk lalu lintas Indonesia
+# OneTraffic: persepsi jalan untuk lalu lintas Indonesia
 
 [![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://image-processing-bddk100-h3qgcot84ilocrcstbyxfk.streamlit.app)
 [![CI](https://github.com/mhdridwannst/Image-Processing-BDDK100/actions/workflows/ci.yml/badge.svg)](https://github.com/mhdridwannst/Image-Processing-BDDK100/actions/workflows/ci.yml)
