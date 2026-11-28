@@ -1,6 +1,7 @@
-ultralytics
+streamlit>=1.52
+ultralytics>=8.3
 opencv-python-headless
-streamlit
+imageio-ffmpeg
 pandas
 pillow
 lap
