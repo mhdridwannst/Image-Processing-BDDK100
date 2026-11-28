@@ -87,7 +87,7 @@ with tab_img:
 
         c1, c2 = st.columns(2)
         c1.image(active_pil, caption="Input Frame", use_container_width=True)
-        c2.image(annotated_rgb, caption="YOLOv8s Perception Output", use_container_width=True
+        c2.image(annotated_rgb, caption="YOLOv8s Perception Output", use_container_width=True)
 
         if counts:
             st.subheader("Class Distribution")
